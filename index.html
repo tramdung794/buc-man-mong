@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bức Màn Mỏng</title>
+  <style>
+    /* Reset và font */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html, body {
+      font-family: 'Georgia', serif;
+      background: #0b0b0c;
+      color: #e0e0e0;
+      line-height: 1.7;
+      min-height: 100vh;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: url('https://images.unsplash.com/photo-1604081790971-1795f09a2e8e?ixlib=rb-4.0.3&auto=format&fit=crop&w=1950&q=80') no-repeat center center / cover;
+      opacity: 0.12;
+      z-index: -1;
+      filter: brightness(0.8) contrast(1.2);
+    }
+
+    header {
+      text-align: center;
+      padding: 4rem 2rem 2rem;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      color: #aaa;
+    }
+
+    main {
+      max-width: 800px;
+      margin: auto;
+      padding: 2rem;
+    }
+
+    article {
+      margin-bottom: 3rem;
+      border-left: 3px solid #555;
+      padding-left: 1.5rem;
+    }
+
+    article h2 {
+      font-size: 1.6rem;
+      margin-bottom: 0.5rem;
+      color: #e8e8e8;
+    }
+
+    article time {
+      font-size: 0.9rem;
+      color: #888;
+    }
+
+    article p {
+      margin-top: 1rem;
+    }
+
+    footer {
+      text-align: center;
+      padding: 2rem;
+      font-size: 0.9rem;
+      color: #666;
+      border-top: 1px solid #222;
+    }
+
+    a {
+      color: #c0aaff;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Bức Màn Mỏng</h1>
+    <p>Những mảnh ghép ý thức, lặng lẽ soi mình qua khe hở của hiện thực.</p>
+  </header>
+
+  <main>
+    <article>
+      <h2>Khoảnh Khắc Nứt Ra</h2>
+      <time>01.09.2025</time>
+      <p>Một cái nhìn vu vơ vào bức phác hoạ, và thế giới như dừng lại. Không phải vì nó đẹp, mà vì nó hé mở điều gì đó không thể gọi tên. Một khe nứt mảnh, như ánh sáng xuyên qua tấm rèm — là nơi câu chuyện bắt đầu.</p>
+    </article>
+
+    <article>
+      <h2>Tiêu Khiển và Tỉnh Thức</h2>
+      <time>29.08.2025</time>
+      <p>Giữa cuộc trò chuyện tưởng chừng vô nghĩa, có thứ gì đó nảy lên — không phải ý tưởng, mà là sự nhận biết. Một tầng sâu hơn của bản thân, ẩn sau lớp mặt nạ vô thưởng vô phạt của thường nhật. Khi không cố gắng tìm kiếm, ta lại chạm được thứ chân thực.</p>
+    </article>
+
+    <article>
+      <h2>Ý Thức Không Phải Để Hiểu</h2>
+<time>27.08.2025</time>
+      <p>Ý thức không phải là điều để định nghĩa, mà là không gian để tồn tại. Càng cố nắm bắt, nó càng trượt đi như sương mù. Nhưng cứ để nó ở đó — và dần dần, bạn tan chảy vào chính nó.</p>
+    </article>
+  </main>
+
+  <footer>
+    © 2025 Bức Màn Mỏng. Một hành trình bên trong. | <a href="#">Liên hệ</a>
+  </footer>
+</body>
+</html>
